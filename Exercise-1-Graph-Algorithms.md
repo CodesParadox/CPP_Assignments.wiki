@@ -27,7 +27,7 @@ BFS is used because it efficiently explores all vertices reachable from a starti
 - Time Complexity: O(V + E), where V is the number of vertices and E is the number of edges.
 - Space Complexity: O(V) for the visited array and queue.
 
-## [**shortestPath**](../../wiki/Deep-Lines-Explanation#shortestpath)
+## [**shortestPath**](https://github.com/CodesParadox/CPP_Assignments/wiki/Deep-Lines-Explanation#shortestpath)
 Finds the shortest path between two vertices in an unweighted graph.
 
 ### Algorithm: Breadth-First Search (BFS)
@@ -41,7 +41,7 @@ BFS is optimal for finding the shortest path in unweighted graphs because it exp
 - Time Complexity: O(V + E)
 - Space Complexity: O(V) for the queue and visited array
 
-## [**isContainsCycle**](../../wiki/Deep-Lines-Explanation#iscontainscycle)
+## [**isContainsCycle**](https://github.com/CodesParadox/CPP_Assignments/wiki/Deep-Lines-Explanation#iscontainscycle)
 Detects if the graph contains a cycle.
 
 ### Algorithm: Depth-First Search (DFS)
@@ -55,7 +55,7 @@ DFS is used because it can efficiently detect back edges, which indicate cycles 
 - Time Complexity: O(V + E)
 - Space Complexity: O(V) for the recursion stack and visited array
 
-## [**isBipartite**](../../wiki/Deep-Lines-Explanation#isbipartite)
+## [**isBipartite**](https://github.com/CodesParadox/CPP_Assignments/wiki/Deep-Lines-Explanation#isbipartite)
 Determines if the graph is bipartite (can be colored with two colors such that no adjacent vertices have the same color).
 
 ### Algorithm: Breadth-First Search (BFS)
@@ -70,7 +70,7 @@ BFS is used because it can efficiently color vertices level by level, which is i
 - Time Complexity: O(V + E)
 - Space Complexity: O(V) for the color array and queue
 
-## [**negativeCycle**](../../wiki/Deep-Lines-Explanation#negativecycle)
+## [**negativeCycle**](https://github.com/CodesParadox/CPP_Assignments/wiki/Deep-Lines-Explanation#negativecycle)
 Detects if the graph contains a negative cycle (a cycle whose edge weights sum to a negative value).
 
 ### Algorithm: Bellman-Ford
