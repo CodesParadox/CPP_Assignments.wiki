@@ -14,7 +14,7 @@ This page provides detailed explanations for the graph algorithms implemented in
 
 _click on the function title to see more details about the code lines_
 
-## [**isConnected**](../../wiki/Deep-Lines-Explanation#isconnected)
+## [**isConnected**](https://github.com/CodesParadox/CPP_Assignments/wiki/Deep-Lines-Explanation#isconnected)
 This function checks if the graph is connected, meaning there is a path between every pair of vertices.
 
 ### Algorithm: Breadth-First Search (BFS)
